@@ -79,7 +79,7 @@
 
       <div class="article__info-box">
         <div class="article__info-box__infos">
-          Livre papier
+          {{ article.type.name }}
           {% if article.has('format') %}
             | <span aria-label="Format">{{ article.format }}</span>
           {% endif %}
