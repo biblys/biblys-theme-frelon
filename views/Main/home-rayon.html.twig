@@ -3,10 +3,16 @@
 {% block main %}
   {#
   CAROUSEL
+  Pour afficher ou masquer le carousel de la page d'accueil,
+  remplacer false par true (afficher) ou true par false (masquer)
+  ci-dessous.
+
   Pour changer le contenu du carousel,
   modifier le code ci-dessous
   #}
+  {% set afficher_carousel_accueil = true %}
 
+  {% if afficher_carousel_accueil %}
   <div id="HomeCarousel" class="carousel slide" data-ride="carousel" data-interval="5000">
 
     {# Indicateurs #}
@@ -113,6 +119,7 @@ dans l'intelligence du monde et de la vie. Extrait du livre Raconter, rédiger, 
 
     <div class="swiper-pagination"></div>
   </div>
+  {% endif %}
 
   <section class="home-page-articles">
     {% for article in articles %}
