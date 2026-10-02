@@ -183,6 +183,7 @@ em {
   }
 
   .site-header .site-navigation .navbar-nav {
+    align-items: center;
     display: flex;
     justify-content: center;
   }
@@ -192,9 +193,11 @@ em {
   }
 
   .site-header .site-navigation .navigation-separator {
+    align-items: center;
     display: inline-flex;
     font-size: 1.25rem;
-    padding: 8px 0;
+    line-height: 1;
+    padding: 0;
   }
 
 }
