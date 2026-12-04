@@ -104,7 +104,7 @@
 
         {% if item %}
           <div class="article__info-box__price">
-            {% if item.has(')selling_price') %}
+            {% if item.has('selling_price') %}
               {{ item.selling_price|currency(true)|raw }}
             {% endif %}
           </div>
